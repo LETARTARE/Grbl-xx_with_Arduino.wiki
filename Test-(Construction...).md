@@ -30,6 +30,7 @@ C is a rotary table with a ratio of 1/90 whose input shaft is driven by a motor 
 [Measurement of speed limits on the number of axes](http://www.usinages.com/threads/images-letartare.50612/page-2#post-720561)
 
 The commands used on successive images:
+![1](https://github.com/LETARTARE/Grbl-xx_with_Arduino/blob/Images/Grbl82MegaF18000X10000.jpg)
 * 1- g01 f18000 x10000 -> F = 30 kHz (seems up because there after malfunctions)
 * 2- g01 f18000 x10000 y10000 -> F = 21 kHz
 * 3- g01 f18000 x10000 y10000 z10000 -> F = 17 kHz
