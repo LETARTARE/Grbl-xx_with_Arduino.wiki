@@ -27,14 +27,18 @@ C is a rotary table with a ratio of 1/90 whose input shaft is driven by a motor 
 *  $14 = 1000.00 (maximum spindle speed in RPM)
 *  $1000 = 1 (steppers: 0 = disabled, 1 = enabled)
 
-[Measurement of speed limits on the number of axes](http://www.usinages.com/threads/images-letartare.50612/page-2#post-720561)
+[Measurement of speed limits on the number of axes]
 
 The commands used on successive images:
-![1](https://github.com/LETARTARE/Grbl-xx_with_Arduino/blob/Images/Grbl82MegaF18000X10000.jpg)
+
 * 1- g01 f18000 x10000 -> F = 30 kHz (seems up because there after malfunctions)
+![1](https://github.com/LETARTARE/Grbl-xx_with_Arduino/blob/Images/Grbl82MegaF18000X10000.jpg)
 * 2- g01 f18000 x10000 y10000 -> F = 21 kHz
+![2](https://github.com/LETARTARE/Grbl-xx_with_Arduino/blob/Images/Grbl82MegaF18000X10000Y10000.jpg)
 * 3- g01 f18000 x10000 y10000 z10000 -> F = 17 kHz
+![3](https://github.com/LETARTARE/Grbl-xx_with_Arduino/blob/Images/Grbl82MegaF18000X10000Y10000Z10000.jpg)
 * 4- g01 f18000 x10000 y10000 z10000 c10000 -> F = 15 kHz
+![4](https://github.com/LETARTARE/Grbl-xx_with_Arduino/blob/Images/Grbl82MegaF18000X10000Y10000Z10000C10000.jpg)
 
 
 
