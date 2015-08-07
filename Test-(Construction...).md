@@ -27,7 +27,7 @@ C is a rotary table with a ratio of 1/90 whose input shaft is driven by a motor 
 *  $14 = 1000.00 (maximum spindle speed in RPM)
 *  $1000 = 1 (steppers: 0 = disabled, 1 = enabled)
 
-[Measurement of speed limits on the number of axes]
+Measurement of speed limits on the number of axes
 
 The commands used on successive images:
 
